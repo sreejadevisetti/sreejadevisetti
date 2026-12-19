@@ -53,16 +53,3 @@
 - Created monitoring dashboards using **Kibana and Fortuna** to identify application availability and latency issues.
 
 ---
-
-### 🚀 Personal Projects
-
-**1. Organic First | Sustainable Farming Awareness Website**
-
-An educational web application promoting organic farming techniques and sustainable agricultural practices, featuring an Azure Bot to answer user queries.
-
-- **Tech Stack:** HTML, CSS, JavaScript, Azure Static Web Apps, Azure Bot
-- **GitHub:** [Organic First](https://github.com/sreejadevisetti/Organic_First)
-
-**2. Netflix Clone | Full Stack Streaming Platform**
-
-Developed
